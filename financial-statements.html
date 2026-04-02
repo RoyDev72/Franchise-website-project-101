@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial Statements | Elite Franchise</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .doc-page {
+        min-height: 100vh;
+        background: #f4f6f8;
+        padding: 40px 20px;
+      }
+      .doc-wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+        padding: 30px;
+      }
+      .table-wrap {
+        overflow-x: auto;
+        margin-top: 16px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #dfe6e9;
+        padding: 12px;
+        text-align: left;
+      }
+      th {
+        background: #2c3e50;
+        color: #fff;
+      }
+      .back-link {
+        display: inline-block;
+        margin-top: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <h1>Elite Franchise</h1>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="index.html#overview">Overview</a></li>
+            <li><a href="index.html#model">Model</a></li>
+            <li><a href="index.html#blog">Blog</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li class="nav-dropdown">
+              <a href="javascript:void(0)" class="dropdown-toggle">Resources</a>
+              <ul class="dropdown-menu">
+                <li><a href="blog.html">Blog</a></li>
+                <li>
+                  <a href="franchise-disclosure-document.html"
+                    >Franchise Disclosure Document</a
+                  >
+                </li>
+                <li>
+                  <a href="financial-statements.html">Financial Statements</a>
+                </li>
+                <li>
+                  <a href="partner-testimonials.html">Partner Testimonials</a>
+                </li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li>
+                  <a href="terms-and-conditions.html">Terms & Conditions</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <div class="nav-toggle" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Build Your Business Empire</h2>
+        <p>Join thousands of successful franchise partners worldwide</p>
+        <a href="index.html#cta-primary" class="btn btn-primary"
+          >Get Started Today</a
+        >
+      </div>
+    </section>
+
+    <section class="doc-page">
+      <div class="doc-wrap">
+        <h1>Financial Statements</h1>
+        <p>
+          Demo financial snapshot to help candidates understand expected
+          performance and cost structure.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>2024</th>
+                <th>2025</th>
+                <th>2026 (Projected)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Total Revenue</td>
+                <td>$1.62B</td>
+                <td>$1.84B</td>
+                <td>$2.05B</td>
+              </tr>
+              <tr>
+                <td>Operating Margin</td>
+                <td>18.7%</td>
+                <td>19.1%</td>
+                <td>20.0%</td>
+              </tr>
+              <tr>
+                <td>Average Unit Revenue</td>
+                <td>$1.08M</td>
+                <td>$1.14M</td>
+                <td>$1.21M</td>
+              </tr>
+              <tr>
+                <td>Average Payback Period</td>
+                <td>24 months</td>
+                <td>22 months</td>
+                <td>20 months</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top: 16px">
+          Figures above are sample values for demo presentation only.
+        </p>
+        <a class="btn btn-primary back-link" href="index.html">Back to Home</a>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
